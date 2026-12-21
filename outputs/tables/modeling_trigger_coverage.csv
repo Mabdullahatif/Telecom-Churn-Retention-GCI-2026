@@ -1,0 +1,5 @@
+trigger,share_of_all_customers,share_of_top10_list,churn_rate_in_list_if_flagged,churn_rate_in_list_if_not
+T1 anniversary window (months 11–12),0.1406,0.3255,0.8264,0.7895
+"T2 older handset (≥ 270 d, tenure ≥ 13 mo)",0.4996,0.586,0.7892,0.8188
+T3 usage fade (< 80 % of 6-mo average),0.2031,0.57,0.8132,0.786
+any trigger,0.6986,0.9685,0.8012,0.8095

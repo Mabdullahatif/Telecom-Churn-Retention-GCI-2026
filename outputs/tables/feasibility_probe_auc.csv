@@ -1,0 +1,8 @@
+model,feature_set,cv_auc_mean,cv_auc_sd,pr_auc_oof
+Gradient boosting (HistGB),all 98 features,0.6919,0.0052,0.6757
+Gradient boosting (HistGB),"all, missingness signal removed (median/mode imputation)",0.6898,0.006,0.6725
+Gradient boosting (HistGB),no demographics / geography / credit,0.6861,0.0041,0.6724
+Gradient boosting (HistGB),"lever features only (19: tenure, handset, usage, plan, service)",0.6754,0.0039,0.6618
+Logistic regression,all 98 features,0.644,0.0036,0.6278
+"Rule score (anniversary + old handset + usage down, 0–3)",3 rules,0.5999,0.0024,0.5623
+Single feature eqpdays,1 feature,0.5747,,

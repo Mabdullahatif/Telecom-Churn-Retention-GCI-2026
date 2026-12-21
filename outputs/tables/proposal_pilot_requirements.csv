@@ -1,0 +1,6 @@
+relative_churn_reduction_to_detect,customers_per_arm,list_customers_needed,subscribers_needed_3_monthly_cohorts,subscribers_needed_6_monthly_cohorts
+5%,54223.0,108446.0,2891893.0,1445947.0
+10%,13245.0,26490.0,706400.0,353200.0
+15%,5748.0,11496.0,306560.0,153280.0
+20%,3155.0,6310.0,168267.0,84133.0
+30%,1332.0,2664.0,71040.0,35520.0

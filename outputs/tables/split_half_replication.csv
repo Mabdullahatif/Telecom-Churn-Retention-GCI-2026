@@ -1,0 +1,8 @@
+contrast,half A: group1 / group2,half A diff (pts),half B: group1 / group2,half B diff (pts)
+months 11–12 vs 6–9,63.2% / 31.6%,31.6,64.3% / 32.1%,32.2
+handset ≥ 270 d vs < 270 d (tenure ≥ 13 mo),54.6% / 41.4%,13.2,54.1% / 41.6%,12.4
+usage down ≥ 20 % vs not (with baseline),58.5% / 47.2%,11.3,58.8% / 47.3%,11.5
+usage down & old handset vs stable & newer,62.6% / 37.9%,24.7,63.2% / 38.3%,24.9
+"plan < $35 & overage > $20 vs plan ≥ $35, no heavy overage",60.2% / 45.5%,14.6,60.2% / 46.0%,14.2
+no care calls vs > 3 per month,51.5% / 44.1%,7.4,52.0% / 45.2%,6.8
+revenue missing vs present,68.0% / 49.4%,18.6,69.4% / 49.6%,19.8

@@ -1,0 +1,10 @@
+model,test_auc,ci_lo,ci_hi,test_pr_auc,cv_auc_dev
+XGBoost,0.6997,0.6928,0.7069,0.6913,0.7013
+Gradient boosting (sklearn),0.6997,0.6928,0.7071,0.6908,0.7007
+"Gradient boosting, raw 98 features",0.6959,0.6886,0.7034,0.6843,0.6956
+"Gradient boosting, no demographics/geography/credit (post-hoc policy variant)",0.6921,0.6851,0.6993,0.6847,0.694
+Random forest,0.6863,0.6796,0.6935,0.6766,0.6857
+Logistic regression,0.6665,0.6595,0.6742,0.6536,0.6655
+Rule score (3 rules),0.6041,0.5972,0.6114,0.5678,0.5999
+Single feature: handset age,0.5712,0.5637,0.5791,0.5477,0.5747
+No-skill prior,0.5,0.5,0.5,0.4956,

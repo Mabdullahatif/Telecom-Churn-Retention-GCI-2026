@@ -1,0 +1,8 @@
+,cv_auc_mean,cv_auc_sd,pr_auc_oof
+XGBoost,0.7013,0.0042,0.6904
+Gradient boosting (sklearn),0.7007,0.0051,0.6894
+"Gradient boosting, raw 98 features",0.6956,0.005,0.6785
+Random forest,0.6857,0.0044,0.6743
+Logistic regression,0.6655,0.0025,0.649
+Rule score (3 rules),0.5999,0.0012,0.5623
+Single feature: handset age,0.5747,0.004,

@@ -1,0 +1,37 @@
+candidate,criterion,score,rationale
+C1 Lifecycle retention targeting (risk score + 3 levers),E,4,"Several replicated effects (tenure cliff, handset age, usage decline: F1–F3, F9); individually modest, AUC ≤ 0.57 per feature (F7)"
+C1 Lifecycle retention targeting (risk score + 3 levers),T,5,"Observed, documented binary outcome (churn, 31–60 days); no nulls; class counts known; classification task fits"
+C1 Lifecycle retention targeting (risk score + 3 levers),A,4,"Three concrete actions, one owner (retention/marketing): pre-anniversary outreach, device-refresh offer, usage-fade call; ranked list fits existing campaign workflow"
+C1 Lifecycle retention targeting (risk score + 3 levers),M,4,Churn is a first-order carrier metric [3][5][7] and retention is a stated priority [4][53]; lifecycle evidence on this data [23]. Lowered from 5 after the Stage 5 supplement: measured randomised save rates are thin and mixed in sign [24][63][65]
+C1 Lifecycle retention targeting (risk score + 3 levers),Q,3,"Churn, ARPU, margin ranges are sourced [5][6][54][57]; but no U.S. offer cost or save rate exists (supplement gaps 1-2), so the case is scenario-based and uplift needs a pilot. Lowered from 4 after the supplement"
+C1 Lifecycle retention targeting (risk score + 3 levers),F,3,Leakage suspects (missing blocks) to ablate; balanced sample needs prior correction [23]; CPNI/TCPA constraints [36][38]; risk-based targeting may not equal uplift [25]
+C2 Handset-refresh programme (old-handset segment only),E,4,Strongest single lever: +13 to +19 pts churn gap at ≥ 19 months tenure (F2)
+C2 Handset-refresh programme (old-handset segment only),T,4,"Same target, restricted to a segment (≈ 49.5k customers) — less data and no ranking outside it"
+C2 Handset-refresh programme (old-handset segment only),A,4,Clear offer (upgrade/refresh); owner = device/retention team
+C2 Handset-refresh programme (old-handset segment only),M,3,"Device installments are a documented lock-in [6][57], but current carrier commentary points both ways: AT&T's CEO says less upgrading oftentimes helps churn [56]; Verizon upgrades fell ~27 % while churn fell [53]. Lowered from 4"
+C2 Handset-refresh programme (old-handset segment only),Q,2,"Equipment is sold below cost at scale (Verizon Consumer ~$2.2B, T-Mobile ~$5.3B in FY2025, computed) [6][57], but no per-customer subsidy cost or causal upgrade effect is sourced. Lowered from 3"
+C2 Handset-refresh programme (old-handset segment only),F,2,Selection effect (committed customers upgrade); modern evidence that upgrading can precede switching [56]; same leakage/prior issues. Lowered from 3
+C3 Plan right-sizing (bill-shock prevention),E,3,"60 % churn at plan < $35 with overage > $20, but only 4.6 % of customers and effects are additive, not special (F4, F8)"
+C3 Plan right-sizing (bill-shock prevention),T,3,"Churn is observed, but plan fit / bill shock is not — overage is only a proxy"
+C3 Plan right-sizing (bill-shock prevention),A,3,"Plan recommendation is a real lever, but it gives up overage revenue (≈ 23 % of revenue is overage)"
+C3 Plan right-sizing (bill-shock prevention),M,3,UK overage/plan-switching study only [33]; a U.S. field experiment shows plan recommendations can raise churn 6 %→10 % [24]
+C3 Plan right-sizing (bill-shock prevention),Q,3,Overage revenue is observable; save/backfire rates are unknown and the sign is uncertain
+C3 Plan right-sizing (bill-shock prevention),F,2,Documented backfire risk [24]; small target pool
+"C4 Value-based budget allocation (risk × value, stand-alone)",E,2,"Churn does not vary with revenue (≈ 48–49 % in Q2–Q5, F5); value only reweights a risk ranking"
+"C4 Value-based budget allocation (risk × value, stand-alone)",T,3,"`rev_Mean` is observed, but no margin or lifetime-value data; revenue ≠ value"
+"C4 Value-based budget allocation (risk × value, stand-alone)",A,3,"Budget allocation is easy to act on, but depends on a risk score existing"
+"C4 Value-based budget allocation (risk × value, stand-alone)",M,3,CLV and profit-based targeting literature [19][26]
+"C4 Value-based budget allocation (risk × value, stand-alone)",Q,2,No margin or cost data in the dataset
+"C4 Value-based budget allocation (risk × value, stand-alone)",F,3,Needs C1's model as an input; adds little on its own
+C5 Behavioural segmentation (clustering + tailored offers),E,2,"No ground truth; EDA found no natural segments (not tested), differences are continuous"
+C5 Behavioural segmentation (clustering + tailored offers),T,2,Unsupervised — no outcome to validate against; metrics are cluster-quality only
+C5 Behavioural segmentation (clustering + tailored offers),A,3,Segment-specific offers are plausible but undefined by the data
+C5 Behavioural segmentation (clustering + tailored offers),M,2,Little verified market evidence collected for it
+C5 Behavioural segmentation (clustering + tailored offers),Q,2,Impact cannot be tied to a measured outcome
+C5 Behavioural segmentation (clustering + tailored offers),F,4,Technically easy; low data risk
+C6 Network quality / care improvement,E,2,"Failed-call rate adds ≈ 5 pts (adjusted OR 1.18); care calls have no independent effect (OR 0.97) (F6, F8)"
+C6 Network quality / care improvement,T,3,"Quality counts are observed, but they are not an outcome of an intervention in the data"
+C6 Network quality / care improvement,A,2,Needs network capex; no location or cell data to localise problems
+C6 Network quality / care improvement,M,3,Satisfaction indices [31][32]; no U.S. evidence linking quality to switching found (gap E4)
+C6 Network quality / care improvement,Q,1,No data to size a benefit
+C6 Network quality / care improvement,F,2,Effect too weak to design a programme around

@@ -1,0 +1,21 @@
+AT&T Inc., “Second Quarter 2026 Earnings Release” (Form 8-K, Exhibit 99.1), 22 Jul 2026. https://www.sec.gov/Archives/edgar/data/0000732717/000073271726000294/t-2q2026exhibit991.htm (accessed 2026-10-10)
+Verizon Communications Inc., “Second Quarter 2026 Earnings Release” (Form 8-K, Exhibit 99), 24 Jul 2026. https://www.sec.gov/Archives/edgar/data/0000732712/000073271226000040/a2026q2exhibit99.htm (accessed 2026-10-10)
+T-Mobile US, Inc., “Form 10-K for the fiscal year ended 31 Dec 2025”, filed 11 Feb 2026. https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/tmus-20251231.htm (accessed 2026-10-11)
+A. Lemmens and C. Croux, “Bagging and Boosting Classification Trees to Predict Churn”, Journal of Marketing Research 43(2), 276–286, May 2006. https://doi.org/10.1509/jmkr.43.2.276 (accessed 2026-10-10)
+Verizon Communications Inc., “Form 10-K for the fiscal year ended 31 Dec 2025” (Consumer segment results), Feb 2026. https://www.verizon.com/about/sites/default/files/2025-Annual-Report-on-Form-10k.pdf (accessed 2026-10-11)
+AT&T Inc., “Form 10-K for the fiscal year ended 31 Dec 2025”, filed 9 Feb 2026. https://www.sec.gov/Archives/edgar/data/732717/000073271726000120/t-20251231.htm (accessed 2026-10-11)
+Federal Communications Commission, “2024 Communications Marketplace Report”, FCC 24-136, 31 Dec 2024. https://docs.fcc.gov/public/attachments/FCC-24-136A1.pdf (accessed 2026-10-11)
+GCI World 2026 course material, “Company A Dataset Overview” (column definitions; Omnicampus, provided file ENG_Company_A_Dataset Overview.docx).
+Teradata Center for Customer Relationship Management at Duke University, “Churn Modeling Tournament: Tournament Overview” (slides). https://www.slideshare.net/fulgie/tournament-overview (accessed 2026-10-10)
+S. V. Nath, “Customer Churn Analysis in the Wireless Industry: A Data Mining Approach”, Oracle conference paper, Daleen Technologies. https://download.oracle.com/owsf_2003/40332.pdf (accessed 2026-10-10)
+AT&T Inc., “Q2 2026 AT&T Inc Earnings Call” (LSEG StreetEvents transcript), 22 Jul 2026. https://investors.att.com/~/media/Files/A/ATT-IR-V2/financial-reports/quarterly-earnings/2026/2Q-2026/t-usq-transcript-2026-07-22.pdf (accessed 2026-10-10)
+E. B. Wilson, “Probable Inference, the Law of Succession, and Statistical Inference”, Journal of the American Statistical Association 22(158), 209–212, 1927. https://doi.org/10.1080/01621459.1927.10502953 (accessed 2026-10-11)
+J. H. Friedman, “Greedy Function Approximation: A Gradient Boosting Machine”, Annals of Statistics 29(5), 1189–1232, Oct 2001. https://doi.org/10.1214/aos/1013203451 (accessed 2026-10-11)
+F. Pedregosa et al., “Scikit-learn: Machine Learning in Python”, Journal of Machine Learning Research 12, 2825–2830, 2011. https://jmlr.org/papers/v12/pedregosa11a.html (accessed 2026-10-11)
+T. Chen and C. Guestrin, “XGBoost: A Scalable Tree Boosting System”, Proc. KDD 2016, arXiv:1603.02754. https://arxiv.org/abs/1603.02754 (accessed 2026-10-11)
+GCI World 2026 course material, “Final Assignment Tutorial — Telecom” (tutorial.ipynb; baseline XGBoost, accuracy 0.6368; Matsuo-Iwasawa Lab, University of Tokyo; Omnicampus).
+47 CFR § 64.2005, “Use of customer proprietary network information without customer approval”, Cornell Legal Information Institute. https://www.law.cornell.edu/cfr/text/47/64.2005 (accessed 2026-10-11)
+T. Verhelst, J. Shrestha, D. Mercier, J.-C. Dewitte, G. Bontempi, “Predicting reach to find persuadable customers: improving uplift models for churn prevention”, Université Libre de Bruxelles (Orange Belgium campaigns, 2020). https://dipot.ulb.ac.be/dspace/bitstream/2013/335292/3/Theo_Verhelst_Reach_modeling.pdf (accessed 2026-10-11)
+E. Ascarza, R. Iyengar, M. Schleicher, “The Perils of Proactive Churn Prevention Using Plan Recommendations: Evidence from a Field Experiment”, Journal of Marketing Research 53(1), 46–60, Feb 2016. https://doi.org/10.1509/jmr.13.0483 (accessed 2026-10-11)
+E. Ascarza, “Retention Futility: Targeting High-Risk Customers Might Be Ineffective”, Journal of Marketing Research 55(1), 80–98, Feb 2018. https://doi.org/10.1509/jmr.16.0163 (accessed 2026-10-11)
+Generative-AI use: Chat GPT (OpenAI). Conversation: https://chatgpt.com/share/6ad6235c-9aec-83ee-8885-89801cb9f9f0
