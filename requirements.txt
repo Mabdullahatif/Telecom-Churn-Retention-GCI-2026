@@ -1,0 +1,15 @@
+# Pinned analysis environment (Python 3.12). Install into a fresh venv:  python -m venv .venv && .venv/bin/pip install -r requirements.txt
+# Licenses verified from installed package metadata (no GPL/AGPL/LGPL/SSPL); pip-audit run 2026-10-10 found no known vulnerabilities in these packages.
+# xgboost-cpu (Apache-2.0) is used instead of xgboost to avoid the proprietary nvidia-nccl dependency; it provides the same `import xgboost`.
+pandas==3.0.6
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+seaborn==0.13.2
+xgboost-cpu==3.4.1
+ipykernel==7.4.0
+nbformat==5.11.1
+nbclient==0.11.0
+nbconvert==7.17.1
