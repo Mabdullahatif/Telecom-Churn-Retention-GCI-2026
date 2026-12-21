@@ -1,0 +1,4 @@
+ranking,k_chosen_on_dev,dev_net_$k,test_net_at_k_$k,test_net_max_over_k_$k(optimistic)
+risk,0.002,6.838,21.409,21.409
+risk x value,0.012,61.323,77.281,91.953
+random,0.002,-24.671,-26.278,-26.278

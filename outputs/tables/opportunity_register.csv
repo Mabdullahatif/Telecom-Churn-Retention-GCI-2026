@@ -1,0 +1,9 @@
+segment,customers,share_of_base,churn_rate,ci_lo,ci_hi,lift_vs_sample,excess_churners,mean_monthly_revenue,candidate_lever,figure
+Revenue/usage block missing,357,0.0036,0.6863,0.6364,0.7322,1.3847,68.3075,,"data issue / winding-down accounts (leakage-suspect, not a lever)",A2
+Tenure months 11–12 (first-anniversary window),14062,0.1406,0.6372,0.6293,0.6452,1.2858,2317.4749,58.0298,pre-expiry renewal / loyalty outreach at months 9–10,F1
+Usage down ≥ 20 % AND handset ≥ 270 days,14531,0.1453,0.6291,0.6212,0.6369,1.2693,2268.8294,40.8295,priority tier: combined offer,F3
+Plan < $35 AND overage > $20,4566,0.0457,0.6021,0.5878,0.6162,1.2148,509.2515,78.7624,plan right-sizing before bill shock,F4
+Usage down ≥ 20 % vs 6-month average,20225,0.2023,0.5863,0.5795,0.593,1.1829,2297.8195,44.0172,early-warning outreach triggered by usage decline,F3
+Area = Northwest/Rocky Mountain,4328,0.0433,0.5691,0.5543,0.5838,1.1482,332.3403,56.3834,regional offer (second-order),F8
+"Handset ≥ 270 days, tenure ≥ 13 months (ageing device)",49515,0.4952,0.5432,0.5389,0.5476,1.0961,4671.4384,51.5031,proactive device-upgrade / refresh offer,F2
+Top-quintile revenue customers (all),19929,0.1993,0.4847,0.4778,0.4917,0.978,-271.273,123.823,value-weight any programme (risk × value),F5

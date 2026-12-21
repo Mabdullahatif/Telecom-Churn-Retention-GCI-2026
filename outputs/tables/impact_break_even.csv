@@ -1,0 +1,4 @@
+,break_even_effect_s,cost_per_contact,value_per_saved_customer_$
+Conservative,0.1476,2.0,399.6065
+Base,0.033,1.0,893.6655
+Optimistic,0.0098,0.5,1499.1613

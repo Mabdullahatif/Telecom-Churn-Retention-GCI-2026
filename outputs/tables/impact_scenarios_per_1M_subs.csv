@@ -1,0 +1,5 @@
+scenario,contacts_per_year,would_be_churners_in_lists,customers_saved,gross_value_$,contact_cost_$,net_programme_$,fixed_run_cost_$,one_off_cost_$,net_after_run_cost_$,npv_3yr_$,payback_months,break_even_subscribers_M
+Conservative,150084.0,5088.4,0.0,0.0,300168.0,-300168.0,150000.0,600000.0,-450168.0,-1719501.3,inf,inf
+Base,150084.0,5088.4,254.4,227365.4,150084.0,77281.4,100000.0,400000.0,-22718.6,-456497.9,inf,3.0
+Optimistic,150084.0,5088.4,763.3,1144244.9,75042.0,1069202.9,80000.0,250000.0,989202.9,2210001.1,3.0,0.2
+Stress (backfire),150084.0,5088.4,-508.8,-454730.8,150084.0,-604814.8,100000.0,400000.0,-704814.8,-2152770.0,inf,inf

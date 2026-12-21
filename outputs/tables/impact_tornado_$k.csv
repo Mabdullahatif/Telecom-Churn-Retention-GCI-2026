@@ -1,0 +1,7 @@
+input,net_at_first_value,net_at_second_value,swing
+Effect s (0 % … 15 %),-150.1,532.0,682.1
+Monthly churn π (0.5 % … 1.8 %),-22.7,298.7,321.4
+Cost per contact ($2 … $0.50),-72.8,152.3,225.1
+Retained horizon H (12 … 36 months),-31.0,175.7,206.7
+Contact depth k (0.5 % … 5 %; base 1.25%),74.2,-56.3,130.6
+Contribution margin (35 % … 48 %),44.0,116.1,72.1

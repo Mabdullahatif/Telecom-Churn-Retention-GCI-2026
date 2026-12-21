@@ -1,0 +1,9 @@
+cohort,n,churn_rate,auc_oof
+tenure 6–9 mo,11295,0.3174,0.6931
+tenure 10–12 mo,14736,0.5801,0.7014
+tenure 13–18 mo,19262,0.5276,0.6615
+tenure 19–24 mo,14883,0.5057,0.6746
+tenure 25–36 mo,15307,0.5021,0.6812
+tenure 37+ mo,4517,0.474,0.7186
+appended long-tenure ID block,1911,0.4778,0.7033
+all other customers,78089,0.4961,0.7006

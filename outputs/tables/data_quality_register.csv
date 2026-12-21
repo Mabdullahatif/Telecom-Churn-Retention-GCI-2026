@@ -1,0 +1,15 @@
+issue,evidence,consequence / handling,status
+Join / keys,Clean 1:1 on Customer_ID; no duplicates or orphans,none,verified
+No timestamps,No date column; observation date and aggregation window unknown,"no temporal validation, seasonality or forecasting",verified
+No cost / offer / contact data,Cannot measure intervention uplift or margin,impact must be a sourced scenario; propose a pilot,verified
+Class balance,"49.6% churn is a sample rate, not a market rate",re-base all $ figures; report AUC / lift,"verified fact, hypothesis on cause"
+Structural missingness,4 column blocks missing for identical rows; revenue/usage block (357 rows) churn 69%,possible leakage; test with/without indicators,"verified, cause = hypothesis"
+Customer_ID ordering,rank corr with tenure -0.83; appended long-tenure block,exclude ID; shuffled splits; cohort checks,verified
+change_* semantics,"documented as %, behaves as absolute difference",treat as absolute change; note discrepancy,verified
+Undocumented columns,"recv_sms_Mean, iwylis_vce_Mean (description 'NaN')",do not base claims on them,verified
+Exact redundancy,"attempt_Mean, complete_Mean, drop_blk_Mean are sums of other columns",drop or keep one; matters for linear models,verified
+Negative / implausible values,133 rows eqpdays<0; a few negative revenue/MRC,"keep, flag; robust transforms",verified
+Outliers,"uniqsubs up to 196; rev_Mean up to 3,843",retain; robust models / log transforms,verified
+Voice-dominated usage,~13-15% have any data calls; 0.9% SMS,limits relevance of modern data-plan benchmarks,verified; era = hypothesis
+Household members indistinguishable,no household ID despite uniqsubs/actvsubs,possible train/test leakage; disclose,verified
+Geography,19 U.S. metro areas in `area`,use U.S. market context,verified

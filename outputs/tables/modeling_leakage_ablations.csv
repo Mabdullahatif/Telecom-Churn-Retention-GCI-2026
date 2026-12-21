@@ -1,0 +1,9 @@
+,cv_auc_mean,cv_auc_sd,delta_vs_reference
+all engineered features (reference),0.7007,0.0051,0.0
+drop revenue/usage block (9 cols + derived),0.688,0.0045,-0.0127
+drop change-vs-baseline (2 cols + derived),0.6976,0.0046,-0.0031
+drop 6-month averages (3 cols + derived),0.7003,0.0046,-0.0004
+"drop billing-adjusted lifetime totals (adjrev, adjmou, adjqty)",0.7004,0.0048,-0.0003
+"drop tenure (months, in_window_11_12, eq_to_tenure)",0.6949,0.0042,-0.0059
+drop demographics / geography / credit,0.694,0.0039,-0.0067
+"drop equipment features (eqpdays, hnd_price, refurb_new, phones, models, dualband, hnd_webcap, eq_to_tenure)",0.6867,0.0058,-0.0141

@@ -1,0 +1,7 @@
+,P(rank 1),P(top 2)
+C1 Lifecycle retention targeting (risk score + 3 levers),0.9147,0.987
+C2 Handset-refresh programme (old-handset segment only),0.0534,0.667
+C3 Plan right-sizing (bill-shock prevention),0.0106,0.1699
+"C4 Value-based budget allocation (risk × value, stand-alone)",0.0045,0.0777
+C5 Behavioural segmentation (clustering + tailored offers),0.0167,0.0927
+C6 Network quality / care improvement,0.0001,0.0057
