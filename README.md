@@ -27,7 +27,7 @@ Company A (U.S. wireless operator, 100,000 customers, no dates in the data) want
 | Deployable variant | Without demographic, area and credit fields: AUC 0.692, top 10% reaches **28.6%** of churners |
 | Economics | At today's churn (about 0.9% a month, an external carrier benchmark) the programme pays only if the action costs about **$1 per contact or less** and cuts churn among contacted customers by more than about **3.3%** |
 | Recommendation | Re-validate on current data, then run a randomised pilot on the top about 1.25% of customers each month; scale only if the measured effect clears break-even |
-| Deck | 15 slides, [`submission/MAbdullahatif.pdf`](submission/MAbdullahatif.pdf) |
+| Deck | 15 slides, [`submission/MAbdullahatif.pdf`](submission/MAbdullahatif.pdf); 8-slide summary: [`presentation/GCI_World_2026_Final_Assignment_Carousel.pdf`](presentation/GCI_World_2026_Final_Assignment_Carousel.pdf) |
 
 The honest core of the result: churn is **moderately predictable** (AUC 0.70), but a retention action's real effect is **unmeasured** in the data and unbenchmarked for U.S. wireless. The base case earns about +$77k a year per million subscribers before fixed costs; a zero-effect action loses about $300k. That is why the proposal is a pilot with a stop rule.
 
@@ -208,6 +208,7 @@ Monthly cycle: refresh data, score everyone, rank by risk x value, take the top 
 | Deliverable | File |
 |---|---|
 | Presentation, 15 slides | [`submission/MAbdullahatif.pdf`](submission/MAbdullahatif.pdf) |
+| Short 8-slide summary (carousel) | [`presentation/GCI_World_2026_Final_Assignment_Carousel.pdf`](presentation/GCI_World_2026_Final_Assignment_Carousel.pdf) |
 | Self-contained, executed analysis notebook (158 cells) | [`submission/MAbdullahatif.ipynb`](submission/MAbdullahatif.ipynb) |
 | Reference list for the submission form | [`submission/references_omnicampus.txt`](submission/references_omnicampus.txt) |
 | Slide source, text and deck builder | [`presentation/`](presentation/) |
@@ -237,7 +238,7 @@ Monthly cycle: refresh data, score everyone, rank by risk x value, take the top 
 │   ├── MAbdullahatif.pdf
 │   ├── MAbdullahatif.ipynb        # single self-contained notebook
 │   └── references_omnicampus.txt
-├── presentation/                  # slides.html, build_deck.py, slide_content.md, PDF
+├── presentation/                  # slides.html, build_deck.py, slide_content.md, PDF; carousel PDF + build_carousel.py
 ├── outputs/
 │   ├── figures/                   # EDA, model, impact and proposal figures (+ slides/)
 │   ├── tables/                    # aggregate result tables only
@@ -286,7 +287,7 @@ Notebooks 04 and 05 read `outputs/tables/locked_test_ids.csv`, which notebook 03
 
 **Model artifact:** `outputs/models/selected_model.joblib` is a fitted scikit-learn pipeline (about 1.9 MB, no customer data). It is a pickle: load it only from a trusted source and with scikit-learn 1.9.1. `selected_model_config.json` lists the features and hyperparameters.
 
-**Rebuilding the deck:** `python presentation/build_deck.py` (requires Google Chrome for headless PDF printing; paths inside `slides.html` are relative).
+**Rebuilding the deck:** `python presentation/build_deck.py` (requires Google Chrome for headless PDF printing; paths inside `slides.html` are relative). The 8-slide carousel is rebuilt with `python3 presentation/build_carousel.py` (also needs Chrome; it reuses the images in `outputs/figures/slides/`).
 
 ---
 
