@@ -7,8 +7,6 @@
 ![Jupyter notebook](https://img.shields.io/badge/notebook-Jupyter-orange)
 ![scikit-learn 1.9.1](https://img.shields.io/badge/scikit--learn-1.9.1-f7931e)
 
-<!-- TODO(owner): add grade/feedback if desired -->
-
 ---
 
 ## TL;DR
